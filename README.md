@@ -4,18 +4,18 @@
 
 <br /><br />
 
-# Pixloo
-
 **Pixel images in a smooth loop** — *Hardware-accelerated Android Live Wallpaper Studio built with Kotlin, Jetpack Compose, and AGSL Shaders.*
 
-<p>
-  <img src="https://img.shields.io/badge/Kotlin-2.2.21-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin 2.2" />
-  <img src="https://img.shields.io/badge/Jetpack_Compose-Studio_UI-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" />
-  <img src="https://img.shields.io/badge/Android-12%2B_(API_31--36)-3DDC84?style=for-the-badge&logo=android&logoColor=black" alt="Android 12+" />
-  <img src="https://img.shields.io/badge/AGSL-RuntimeShader-E86A4A?style=for-the-badge&logo=opengl&logoColor=white" alt="AGSL RuntimeShader" />
-  <img src="https://img.shields.io/badge/Lottie-60_FPS_Intro-00DDB3?style=for-the-badge" alt="Lottie 60 FPS" />
-  <img src="https://img.shields.io/badge/JVM_Tests-94_Passing-1F8A56?style=for-the-badge&logo=gradle&logoColor=white" alt="94 Unit Tests Passing" />
-  <img src="https://img.shields.io/badge/License-MIT-1E1715?style=for-the-badge" alt="MIT License" />
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-2.2-E86A4A?style=for-the-badge&logo=kotlin&logoColor=white&labelColor=1E1715" alt="Kotlin 2.2" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-Studio_UI-E86A4A?style=for-the-badge&logo=jetpackcompose&logoColor=white&labelColor=1E1715" alt="Jetpack Compose Studio UI" />
+  <img src="https://img.shields.io/badge/Android-12%2B-E86A4A?style=for-the-badge&logo=android&logoColor=white&labelColor=1E1715" alt="Android 12+" />
+  <img src="https://img.shields.io/badge/AGSL-Shaders-E86A4A?style=for-the-badge&logo=opengl&logoColor=white&labelColor=1E1715" alt="AGSL Shaders" />
+  <br />
+  <img src="https://img.shields.io/badge/Lottie-60_FPS-E65C3B?style=for-the-badge&labelColor=1E1715" alt="Lottie 60 FPS" />
+  <img src="https://img.shields.io/badge/Tests-94_Passing-1F8A56?style=for-the-badge&logo=gradle&logoColor=white&labelColor=1E1715" alt="94 Tests Passing" />
+  <img src="https://img.shields.io/badge/Version-v2.2.0-1E1715?style=for-the-badge&labelColor=E65C3B" alt="Version v2.2.0" />
+  <img src="https://img.shields.io/badge/License-MIT-7D6D68?style=for-the-badge&labelColor=1E1715" alt="License MIT" />
 </p>
 
 </div>
@@ -26,39 +26,32 @@
 
 **Pixloo** transforms a static Polaroid-collage home-screen wallpaper into a living, touch-responsive frame. It keeps your full-screen static backdrop razor-sharp while rendering a single, pixel-locked photo frame powered by hardware-accelerated transitions, smooth Ken Burns motion, and instant tap-to-skip interaction — while sleeping at **0 FPS** whenever the home screen is hidden or static.
 
-<details>
-<summary><strong>Preview Showcase (Screenshots Slot — Ready for Sanitized Captures)</strong></summary>
+### Studio UI Preview
 
-<br />
-
+<!-- Swap the .svg vector mockups below with sanitized .png device captures anytime while keeping the same 3-column table layout -->
+<div align="center">
 <table>
   <tr>
-    <th align="center">Photos &amp; Crop Studio</th>
-    <th align="center">Zero-Scroll Frame Fit</th>
-    <th align="center">Live AGSL Motion</th>
+    <th align="center">Photos Gallery</th>
+    <th align="center">Frame Fit Studio</th>
+    <th align="center">Motion &amp; Shaders</th>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <!-- Drop sanitized screenshot at docs/assets/preview_photos.png -->
-      <img src="docs/assets/preview_photos.png" alt="Pixloo Photos Tab" width="240" /><br />
-      <sub><b>Photos Tab</b><br />Custom backdrop banner, curated grid, and stretch-proof Crop &amp; Rotate studio.</sub>
+      <img src="docs/assets/preview-photos.svg" alt="Pixloo Photos Gallery UI" width="240" /><br />
+      <sub>Curated backdrop, 3-column Polaroid grid &amp; Crop/Rotate studio.</sub>
     </td>
     <td align="center" width="33%">
-      <!-- Drop sanitized screenshot at docs/assets/preview_fit.png -->
-      <img src="docs/assets/preview_fit.png" alt="Pixloo Frame Fit Studio" width="240" /><br />
-      <sub><b>Frame Fit Studio</b><br />Drag-to-align 6:13 live mockup with 1×/2× zoom and Vernier ruler dial.</sub>
+      <img src="docs/assets/preview-fit.svg" alt="Pixloo Zero-Scroll Frame Fit UI" width="240" /><br />
+      <sub>Live 6:13 alignment stage, 1×/2× zoom &amp; Vernier ruler dial.</sub>
     </td>
     <td align="center" width="33%">
-      <!-- Drop sanitized screenshot at docs/assets/preview_motion.png -->
-      <img src="docs/assets/preview_motion.png" alt="Pixloo Motion Studio" width="240" /><br />
-      <sub><b>Motion &amp; Shaders</b><br />Tap-to-preview AGSL stage, animated glyphs, and hairline speed controls.</sub>
+      <img src="docs/assets/preview-motion.svg" alt="Pixloo Motion & AGSL Shaders UI" width="240" /><br />
+      <sub>Interactive shader preview, animated glyphs &amp; hairline slider.</sub>
     </td>
   </tr>
 </table>
-
-> **Note:** Replace or add `docs/assets/preview_photos.png`, `docs/assets/preview_fit.png`, and `docs/assets/preview_motion.png` with privacy-safe sample screenshots before publishing visuals.
-
-</details>
+</div>
 
 ---
 

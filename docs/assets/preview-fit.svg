@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="520" viewBox="0 0 260 520" role="img" aria-label="Pixloo fit preview">
+  <defs>
+    <clipPath id="screen-fit">
+      <rect x="8" y="8" width="244" height="504" rx="28" />
+    </clipPath>
+    <linearGradient id="bg-fit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF3EE" />
+      <stop offset="100%" stop-color="#F7EAE2" />
+    </linearGradient>
+    <linearGradient id="coral-fit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF8360" />
+      <stop offset="100%" stop-color="#E65C3B" />
+    </linearGradient>
+    <filter id="card-sh-fit" x="-15%" y="-15%" width="130%" height="140%">
+      <feDropShadow dx="0" dy="4" stdDeviation="6" flood-color="#1E1715" flood-opacity="0.06" />
+    </filter>
+    <filter id="dock-sh-fit" x="-15%" y="-25%" width="130%" height="160%">
+      <feDropShadow dx="0" dy="6" stdDeviation="8" flood-color="#1E1715" flood-opacity="0.10" />
+    </filter>
+  </defs>
+
+  <!-- Outer Aluminum Bezel -->
+  <rect x="2" y="2" width="256" height="516" rx="33" fill="#EFE4DD" stroke="#DECFC6" stroke-width="1.5" />
+  <rect x="6" y="6" width="248" height="508" rx="30" fill="#FFFFFF" />
+
+  <g clip-path="url(#screen-fit)">
+    <rect x="8" y="8" width="244" height="504" fill="url(#bg-fit)" />
+
+    <!-- Top Status & Header -->
+    <text x="24" y="28" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="600" fill="#231B1A">10:59</text>
+    <rect x="212" y="21" width="16" height="8" rx="2.5" fill="none" stroke="#231B1A" stroke-width="1" />
+    <rect x="213.5" y="22.5" width="11" height="5" rx="1.2" fill="#059669" />
+
+    <!-- Seamless Top Header Bar -->
+    <rect x="20" y="38" width="20" height="20" rx="6" fill="url(#coral-fit)" />
+    <rect x="24" y="42" width="12" height="12" rx="3" fill="#FAF3EE" />
+    <circle cx="30" cy="48" r="2.2" fill="#E65C3B" />
+    <text x="46" y="53" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13.5" font-weight="800" fill="#1E1715">Pixloo</text>
+
+    <!-- Set Wallpaper Pill & Gear -->
+    <rect x="135" y="37" width="76" height="22" rx="11" fill="#FFFFFF" stroke="#ECE0D8" stroke-width="1" />
+    <rect x="143" y="43.5" width="6.5" height="9" rx="1.5" fill="none" stroke="#E65C3B" stroke-width="1.2" />
+    <text x="153" y="51" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8" font-weight="700" fill="#231B1A">Wallpaper</text>
+    <circle cx="227" cy="48" r="11" fill="#FFFFFF" stroke="#ECE0D8" stroke-width="1" />
+    <circle cx="227" cy="48" r="3.6" fill="none" stroke="#4A3E3B" stroke-width="1.2" />
+    <circle cx="227" cy="48" r="1.2" fill="#4A3E3B" />
+
+    <!-- Top Pinned 6:13 Mockup Stage -->
+    <g filter="url(#card-sh-fit)">
+      <rect x="85" y="72" width="90" height="195" rx="14" fill="#1D1715" stroke="#E8DDD6" stroke-width="1.5" />
+    </g>
+    <!-- Mockup Backdrop Art inside 6:13 Phone -->
+    <rect x="88" y="75" width="84" height="189" rx="12" fill="#F6EAE2" />
+    <circle cx="110" cy="100" r="10" fill="#FDE68A" opacity="0.7" />
+    <circle cx="154" cy="116" r="7" fill="#FF9C7B" opacity="0.45" />
+    <rect x="102" y="96" width="56" height="22" rx="6" fill="#FFFFFF" opacity="0.75" />
+    <rect x="102" y="218" width="56" height="30" rx="6" fill="#FFFFFF" opacity="0.75" />
+
+    <!-- Pixel-Locked Square Photo Cutout with Coral Drag Brackets -->
+    <rect x="110" y="158" width="40" height="39" fill="url(#coral-fit)" />
+    <circle cx="139" cy="171" r="6" fill="#FFF3E8" opacity="0.9" />
+    <path d="M110 185 Q124 173 136 183 T150 180 L150 197 L110 197 Z" fill="#8C2F1C" opacity="0.55" />
+    <g fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linecap="round">
+      <path d="M110 166 L110 158 L118 158" />
+      <path d="M142 158 L150 158 L150 166" />
+      <path d="M110 189 L110 197 L118 197" />
+      <path d="M142 197 L150 197 L150 189" />
+    </g>
+
+    <!-- 1x Zoom Toggle Pill -->
+    <rect x="196" y="74" width="40" height="22" rx="11" fill="#FFFFFF" stroke="#EAE0DA" stroke-width="1" />
+    <circle cx="208" cy="85" r="4" fill="none" stroke="#1E1715" stroke-width="1.1" />
+    <text x="223" y="88" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#1E1715">1&#x00D7;</text>
+
+    <text x="130" y="280" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="7.5" font-weight="500" fill="#A6968F">Drag frame to align</text>
+
+    <!-- Bottom Zero-Scroll White Porcelain Control Deck -->
+    <path d="M8 310 Q8 290 28 290 L232 290 Q252 290 252 310 L252 512 L8 512 Z" fill="#FFFFFF" stroke="#F2E7E1" stroke-width="1" />
+    <rect x="116" y="298" width="28" height="3" rx="1.5" fill="#E8DDD7" />
+
+    <!-- 5-Mode Selector Strip -->
+    <rect x="18" y="311" width="42" height="20" rx="10" fill="#FFEAE2" />
+    <text x="39" y="324" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8" font-weight="700" fill="#D95637">Width</text>
+    <text x="79" y="324" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8" font-weight="600" fill="#7D6D68">Height</text>
+    <text x="126" y="324" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8" font-weight="600" fill="#7D6D68">Position</text>
+    <text x="176" y="324" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8" font-weight="600" fill="#7D6D68">Corners</text>
+    <text x="218" y="324" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8" font-weight="600" fill="#7D6D68">Style</text>
+
+    <!-- Ruler Value Pill -->
+    <rect x="104" y="352" width="52" height="19" rx="9.5" fill="#F6EEE9" stroke="#EAE0DA" stroke-width="1" />
+    <text x="130" y="364.5" text-anchor="middle" font-family="'JetBrains Mono', 'SFMono-Regular', Consolas, monospace" font-size="8" font-weight="700" fill="#8E7F79">Default</text>
+
+    <!-- Vernier Ruler Dial + Left/Right Steppers -->
+    <circle cx="34" cy="408" r="12" fill="#F6EEE9" stroke="#231B1A" stroke-opacity="0.16" stroke-width="1" />
+    <line x1="30" y1="408" x2="38" y2="408" stroke="#231B1A" stroke-width="1.3" stroke-linecap="round" />
+
+    <line x1="60" y1="401.0" x2="60" y2="415.0" stroke="#C9B9B2" stroke-width="1.3" stroke-linecap="round" opacity="0.18" />
+    <line x1="67" y1="404.0" x2="67" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.22" />
+    <line x1="74" y1="404.0" x2="74" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.30" />
+    <line x1="81" y1="404.0" x2="81" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.39" />
+    <line x1="88" y1="404.0" x2="88" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.48" />
+    <line x1="95" y1="401.0" x2="95" y2="415.0" stroke="#C9B9B2" stroke-width="1.3" stroke-linecap="round" opacity="0.57" />
+    <line x1="102" y1="404.0" x2="102" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.65" />
+    <line x1="109" y1="404.0" x2="109" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.74" />
+    <line x1="116" y1="404.0" x2="116" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.83" />
+    <line x1="123" y1="404.0" x2="123" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.91" />
+    <line x1="137" y1="404.0" x2="137" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.91" />
+    <line x1="144" y1="404.0" x2="144" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.83" />
+    <line x1="151" y1="404.0" x2="151" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.74" />
+    <line x1="158" y1="404.0" x2="158" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.65" />
+    <line x1="165" y1="401.0" x2="165" y2="415.0" stroke="#C9B9B2" stroke-width="1.3" stroke-linecap="round" opacity="0.57" />
+    <line x1="172" y1="404.0" x2="172" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.48" />
+    <line x1="179" y1="404.0" x2="179" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.39" />
+    <line x1="186" y1="404.0" x2="186" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.30" />
+    <line x1="193" y1="404.0" x2="193" y2="412.0" stroke="#E3D7D1" stroke-width="0.9" stroke-linecap="round" opacity="0.22" />
+    <line x1="200" y1="401.0" x2="200" y2="415.0" stroke="#C9B9B2" stroke-width="1.3" stroke-linecap="round" opacity="0.18" />
+
+    <!-- Center Coral Needle + Soft Glow -->
+    <line x1="130" y1="395" x2="130" y2="421" stroke="#E86A4A" stroke-opacity="0.22" stroke-width="5.5" stroke-linecap="round" />
+    <line x1="130" y1="395" x2="130" y2="421" stroke="#E86A4A" stroke-width="2.2" stroke-linecap="round" />
+
+    <circle cx="226" cy="408" r="12" fill="#F6EEE9" stroke="#231B1A" stroke-opacity="0.16" stroke-width="1" />
+    <line x1="222" y1="408" x2="230" y2="408" stroke="#231B1A" stroke-width="1.3" stroke-linecap="round" />
+    <line x1="226" y1="404" x2="226" y2="412" stroke="#231B1A" stroke-width="1.3" stroke-linecap="round" />
+    <g filter="url(#dock-sh-fit)">
+      <rect x="20" y="458" width="220" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.96" stroke="#EFE4DD" stroke-width="1" />
+    </g>
+    <rect x="94.7" y="461" width="70.7" height="30" rx="15" fill="#FFEAE2" />
+    <text x="59.3" y="479.5" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8.5" font-weight="600" fill="#8E7F79">Photos</text>
+    <text x="130.0" y="479.5" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8.5" font-weight="700" fill="#E05A3A">Frame Fit</text>
+    <text x="200.7" y="479.5" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="8.5" font-weight="600" fill="#8E7F79">Motion</text>
+    <rect x="98" y="502" width="64" height="3" rx="1.5" fill="#1E1715" opacity="0.24" />
+  </g>
+</svg>

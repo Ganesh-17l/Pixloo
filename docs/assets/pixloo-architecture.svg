@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-label="Pixloo 4-Layer Architecture Diagram">
+  <defs>
+    <linearGradient id="archBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF3EE" />
+      <stop offset="100%" stop-color="#F6EAE3" />
+    </linearGradient>
+    <linearGradient id="coralAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FF8360" />
+      <stop offset="100%" stop-color="#E65C3B" />
+    </linearGradient>
+    <filter id="cardDrop" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#1E1715" flood-opacity="0.07" />
+    </filter>
+    <marker id="arrowCoral" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto">
+      <path d="M1,1 L8,5 L1,9" fill="none" stroke="#E86A4A" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+    <marker id="arrowInk" markerWidth="10" markerHeight="10" refX="7" refY="5" orient="auto">
+      <path d="M1,1 L8,5 L1,9" fill="none" stroke="#7D6D68" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+    </marker>
+  </defs>
+
+  <rect width="1200" height="520" rx="28" fill="url(#archBg)" stroke="#EDE0D9" stroke-width="1.5" />
+
+  <!-- Diagram Header -->
+  <text x="48" y="54" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="700" fill="#1E1715">Pixloo Runtime &amp; Media Pipeline Architecture</text>
+  <text x="48" y="80" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="14" font-weight="500" fill="#7D6D68">Zero-allocation GPU WallpaperService decoupled cleanly from Jetpack Compose configuration &amp; pure JVM math</text>
+
+  <!-- Layer 1: Compose Light Studio UI -->
+  <g transform="translate(48, 120)" filter="url(#cardDrop)">
+    <rect width="248" height="276" rx="22" fill="#FFFFFF" stroke="#EADED8" stroke-width="1.5" />
+    <rect x="0" y="0" width="248" height="44" rx="22" fill="#FFF0EA" />
+    <rect x="0" y="22" width="248" height="22" fill="#FFF0EA" />
+    <text x="20" y="28" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#D95637" letter-spacing="0.4">LAYER 1 • COMPANION UI</text>
+
+    <text x="20" y="76" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="700" fill="#1E1715">Compose Light Studio</text>
+    <g font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#6D5E59">
+      <rect x="18" y="96" width="212" height="36" rx="11" fill="#FAF3EE" />
+      <text x="30" y="118.5" font-weight="600" fill="#231B1A">2.4s 60fps Lottie + Polaroid Intro</text>
+
+      <rect x="18" y="140" width="212" height="36" rx="11" fill="#FAF3EE" />
+      <text x="30" y="162.5" font-weight="600" fill="#231B1A">Crop &amp; Rotate (Uniform Matrix)</text>
+
+      <rect x="18" y="184" width="212" height="36" rx="11" fill="#FAF3EE" />
+      <text x="30" y="206.5" font-weight="600" fill="#231B1A">Vernier Ruler &amp; Section Apply Pill</text>
+
+      <rect x="18" y="228" width="212" height="32" rx="10" fill="#F3E8E2" />
+      <text x="30" y="248.5" font-size="11.5" font-weight="600" fill="#7D6D68">Lifecycle-Gated Previews</text>
+    </g>
+  </g>
+
+  <!-- Connector 1 -> 2 -->
+  <line x1="296" y1="258" x2="334" y2="258" stroke="#E86A4A" stroke-width="2.2" marker-end="url(#arrowCoral)" />
+  <text x="315" y="244" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#D95637">Flow</text>
+
+  <!-- Layer 2: DataStore & Two-Slot Preloader -->
+  <g transform="translate(340, 120)" filter="url(#cardDrop)">
+    <rect width="256" height="276" rx="22" fill="#FFFFFF" stroke="#EADED8" stroke-width="1.5" />
+    <rect x="0" y="0" width="256" height="44" rx="22" fill="#FFF0EA" />
+    <rect x="0" y="22" width="256" height="22" fill="#FFF0EA" />
+    <text x="20" y="28" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#D95637" letter-spacing="0.4">LAYER 2 • DATA &amp; PIPELINE</text>
+
+    <text x="20" y="76" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="700" fill="#1E1715">DataStore &amp; Preloader</text>
+    <g font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#6D5E59">
+      <rect x="18" y="96" width="220" height="36" rx="11" fill="#FAF3EE" />
+      <text x="30" y="118.5" font-weight="600" fill="#231B1A">Reactive SettingsRepository</text>
+
+      <rect x="18" y="140" width="220" height="36" rx="11" fill="#FAF3EE" />
+      <text x="30" y="162.5" font-weight="600" fill="#231B1A">TwoSlotMediaPipeline&lt;Bitmap&gt;</text>
+
+      <rect x="18" y="184" width="220" height="36" rx="11" fill="#FAF3EE" />
+      <text x="30" y="206.5" font-weight="600" fill="#231B1A">ImageDecoder Single-Pass (~1.1MB)</text>
+
+      <rect x="18" y="228" width="220" height="32" rx="10" fill="#F3E8E2" />
+      <text x="30" y="248.5" font-size="11.5" font-weight="600" fill="#7D6D68">Durable Fragile-URI Local Vault</text>
+    </g>
+  </g>
+
+  <!-- Connector 2 -> 3 -->
+  <line x1="596" y1="258" x2="634" y2="258" stroke="#E86A4A" stroke-width="2.2" marker-end="url(#arrowCoral)" />
+  <text x="615" y="244" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#D95637">Slots</text>
+
+  <!-- Layer 3: GPU WallpaperService -->
+  <g transform="translate(640, 120)" filter="url(#cardDrop)">
+    <rect width="276" height="276" rx="22" fill="#1E1715" stroke="#362A26" stroke-width="1.5" />
+    <rect x="0" y="0" width="276" height="44" rx="22" fill="url(#coralAccent)" />
+    <rect x="0" y="22" width="276" height="22" fill="url(#coralAccent)" />
+    <text x="20" y="28" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF" letter-spacing="0.4">LAYER 3 • GPU RENDER ENGINE</text>
+
+    <text x="20" y="76" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF">PixlooWallpaperService</text>
+    <g font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="12.5">
+      <rect x="18" y="96" width="240" height="36" rx="11" fill="#2B221F" />
+      <text x="30" y="118.5" font-weight="600" fill="#FAF3EE">HardwareRenderer + RenderNode</text>
+
+      <rect x="18" y="140" width="240" height="36" rx="11" fill="#2B221F" />
+      <text x="30" y="162.5" font-weight="600" fill="#FAF3EE">AGSL RuntimeShader + 6 Drawers</text>
+
+      <rect x="18" y="184" width="240" height="36" rx="11" fill="#2B221F" />
+      <text x="30" y="206.5" font-weight="600" fill="#FAF3EE">0 / 30 / 60+ FPS Adaptive Pacing</text>
+
+      <rect x="18" y="228" width="240" height="32" rx="10" fill="#3B2D29" />
+      <text x="30" y="248.5" font-size="11.5" font-weight="600" fill="#FF9C7B">Battery Saver Auto-Pause + Watchdog</text>
+    </g>
+  </g>
+
+  <!-- Connector 3 <-> 4 -->
+  <line x1="956" y1="258" x2="922" y2="258" stroke="#E86A4A" stroke-width="2.2" marker-end="url(#arrowCoral)" />
+  <text x="939" y="244" text-anchor="middle" font-family="'Plus Jakarta Sans', 'Segoe UI', sans-serif" font-size="10.5" font-weight="700" fill="#D95637">Skip</text>
+
+  <!-- Layer 4: MIUI / HyperOS Tap Recognizer -->
+  <g transform="translate(960, 120)" filter="url(#cardDrop)">
+    <rect width="192" height="276" rx="22" fill="#FFFFFF" stroke="#EADED8" stroke-width="1.5" />
+    <rect x="0" y="0" width="192" height="44" rx="22" fill="#FFF0EA" />
+    <rect x="0" y="22" width="192" height="22" fill="#FFF0EA" />
+    <text x="16" y="28" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="11.5" font-weight="700" fill="#D95637" letter-spacing="0.4">LAYER 4 • INTERACTION</text>
+
+    <text x="16" y="76" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="16" font-weight="700" fill="#1E1715">Tap Recognizer</text>
+    <g font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="12">
+      <rect x="14" y="96" width="164" height="36" rx="11" fill="#FAF3EE" />
+      <text x="24" y="118.5" font-weight="600" fill="#231B1A">Hit-Test FrameBounds</text>
+
+      <rect x="14" y="140" width="164" height="36" rx="11" fill="#FAF3EE" />
+      <text x="24" y="162.5" font-weight="600" fill="#231B1A">MIUI CANCEL Recovery</text>
+
+      <rect x="14" y="184" width="164" height="36" rx="11" fill="#FAF3EE" />
+      <text x="24" y="206.5" font-weight="600" fill="#231B1A">COMMAND_TAP Dedup</text>
+
+      <rect x="14" y="228" width="164" height="32" rx="10" fill="#F3E8E2" />
+      <text x="24" y="248.5" font-size="11" font-weight="600" fill="#7D6D68">Tap-Origin Optical Glint</text>
+    </g>
+  </g>
+
+  <!-- Foundation Bar: Pure Kotlin Core Geometry & Math -->
+  <g transform="translate(48, 424)">
+    <rect width="1104" height="62" rx="16" fill="#FFFFFF" stroke="#EADED8" stroke-width="1.5" />
+    <text x="24" y="27" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="13" font-weight="700" fill="#1E1715">PURE KOTLIN FOUNDATION (ZERO ANDROID IMPORTS • 94 JVM UNIT TESTS)</text>
+    <text x="24" y="47" font-family="'Plus Jakarta Sans', 'Segoe UI', system-ui, sans-serif" font-size="12.5" fill="#7D6D68">FrameGeometryCalculator • ImageCropCalculator • CropViewportMath • EasingCurves • KenBurnsMotionCalculator • FramePacingPolicy • FramePlaybackScheduler • FrameTapGestureRecognizer</text>
+  </g>
+</svg>

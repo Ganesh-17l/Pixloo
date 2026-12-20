@@ -1,0 +1,32 @@
+# Signing secrets
+keystore/
+*.jks
+*.keystore
+keystore.properties
+
+# Local & IDE files
+/local.properties
+.gradle/
+.idea/
+.kotlin/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Build artifacts & local ADB captures
+*.apk
+*.aab
+*.ap_
+*.dex
+v210_*.png
+final_*.png
+*screencap*.png
+
+# Python cache
+__pycache__/
+*.pyc
